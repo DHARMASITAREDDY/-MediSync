@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app id="WebApp_ID" version="2.4"
+         xmlns="http://java.sun.com/xml/ns/j2ee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://java.sun.com/xml/ns/j2ee
+                             http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd">
+
+    <display-name>HospitalManagement</display-name>
+
+    <!-- Welcome Page -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- Mapping JSP pages as direct resources -->
+    <servlet>
+        <servlet-name>PatientPage</servlet-name>
+        <jsp-file>/patients.jsp</jsp-file>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>PatientPage</servlet-name>
+        <url-pattern>/patients</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DoctorPage</servlet-name>
+        <jsp-file>/doctor.jsp</jsp-file>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DoctorPage</servlet-name>
+        <url-pattern>/doctors</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AppointmentPage</servlet-name>
+        <jsp-file>/appointment.jsp</jsp-file>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AppointmentPage</servlet-name>
+        <url-pattern>/appointments</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LoginPage</servlet-name>
+        <jsp-file>/login.jsp</jsp-file>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginPage</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>SignupPage</servlet-name>
+        <jsp-file>/signup.jsp</jsp-file>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SignupPage</servlet-name>
+        <url-pattern>/signup</url-pattern>
+    </servlet-mapping>
+
+    <!-- Add more mappings if needed -->
+
+</web-app>
